@@ -1,0 +1,51 @@
+BSD 3-Clause License
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+-- 以下 Google 翻訳 (2025/11) --
+BSD 3条項ライセンス
+
+ソースコードおよびバイナリ形式での再配布および使用は、改変の有無にかかわらず、以下
+の条件を満たす場合に許可されます。
+
+1. ソースコードの再配布には、上記の著作権表示、この条件一覧、および以下の免責事項を
+必ず含めてください。
+
+2. バイナリ形式での再配布には、上記の著作権表示、この条件一覧、および以下の免責事項
+を、配布物に付属するドキュメントおよび/またはその他の資料に再現してください。
+
+3. 著作権者またはその貢献者の氏名を、事前の書面による許可なく、本ソフトウェアから派
+生した製品の推奨または宣伝に使用してはなりません。
+
+本ソフトウェアは、著作権者および貢献者によって「現状のまま」で提供されます。
+明示的または黙示的な保証（商品性、特定目的への適合性に関する黙示的な保証を含みますが、
+これらに限定されません）は、一切いたしません。
+いかなる場合においても、著作権者または貢献者は、本ソフトウェアの使用に起因して生じた
+いかなる直接的、間接的、偶発的、特別、懲罰的、または結果的な損害（代替品またはサービ
+スの調達、使用、データ、または利益の喪失、または事業の中断を含むがこれらに限定されない）
+についても、契約責任、厳格責任、または不法行為（過失その他を含む）のいずれの責任理論
+に基づくものであっても、たとえ当該損害の可能性について知らされていたとしても、一切の
+責任を負わないものとします。

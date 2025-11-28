@@ -1,0 +1,67 @@
+services:
+  fastapi:
+    build:
+      context: ./fastapi
+      dockerfile: Dockerfile
+    container_name: sinkokin_fastapi
+    #restart: always
+    depends_on:
+      - mariadb
+    ports:
+      - 30080:8000
+    volumes:
+      - ./fastapi/app:/app
+    logging:
+      driver: json-file
+      options:
+        max-file: "1"
+        max-size: 10m
+
+  mariadb:
+    build:
+      context: ./mariadb
+      dockerfile: Dockerfile
+    container_name: sinkokin_mariadb
+    #restart: always
+    volumes:
+      - ./mariadb/initdb.d:/docker-entrypoint-initdb.d
+      - database:/var/lib/mysql
+    #ports:
+    #  - 33306:3306
+    environment:
+      - MYSQL_ROOT_PASSWORD=root
+      - MYSQL_DATABASE=sinkokin
+      - MYSQL_USER=sinkokin
+      - MYSQL_PASSWORD=sinkokin
+      - TZ=Asia/Tokyo
+    logging:
+      driver: json-file
+      options:
+        max-file: "1"
+        max-size: 10m
+
+# データベースの中身を見たい場合は、以下のコメントを消してビルドする
+#  phpmyadmin:
+#    build:
+#      context: ./phpmyadmin
+#      dockerfile: Dockerfile
+#    container_name: sinkokin_phpmyadmin
+#    #restart: always
+#    environment:
+#      - PMA_ARBITRARY=1
+#      - PMA_HOST=mariadb
+#      - PMA_USER=root
+#      - PMA_PASSWORD=root
+#      - TZ=Asia/Tokyo
+#    depends_on:
+#      - mariadb
+#    ports:
+#      - 30081:80
+#    logging:
+#      driver: json-file
+#      options:
+#        max-file: "1"
+#        max-size: 10m
+
+volumes:
+  database:
